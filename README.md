@@ -112,7 +112,7 @@ RIFLE/
 | Model | Download | Extraction code | Local path |
 | --- | --- | --- | --- |
 | Stable Diffusion 2.1 base (`sd21.zip`) | [Baidu Netdisk](https://pan.baidu.com/s/15GuxzqXme4yycgWdqsen8g?pwd=ca6v) | `ca6v` | `preset/models/sd21/` |
-| RIFLE checkpoint (`RIFLE.pkl`) | [Baidu Netdisk](https://pan.baidu.com/s/1EIUj_0phH5XWK6w8_7xAhw?pwd=w99g) | `w99g` | `weights/RIFLE.pkl` |
+| RIFLE checkpoint (`RIFLE.pkl`) | [Baidu Netdisk](https://pan.baidu.com/s/1Jz5MFGhaPYexcedVC2dxAg?pwd=qir8) | `qir8` | `weights/RIFLE.pkl` |
 
 Download both assets. Extract `sd21.zip` and place the SD2.1 model directory at
 `preset/models/sd21/`,
