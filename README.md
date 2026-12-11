@@ -6,7 +6,7 @@
 
 # RIFLE: Removal of Image Flicker-Banding via Latent Diffusion Enhancement
 
-[LiBo Zhu](https://github.com/LiBoZhu030073), [Zihan Zhou](https://github.com/ZZH-qwq), [Xiaoyang Liu](), [Weihang Zhang](), [Keyu Shi](), [Yifan Fu]() and [Yulun Zhang](http://yulunzhang.com/)
+[LiBo Zhu](https://github.com/LiBoZhu030073), [Zihan Zhou](https://github.com/ZZH-qwq), [Xiaoyang Liu](), Zhiyi Zhou, [Weihang Zhang](), [Keyu Shi](), [Yifan Fu]() and [Yulun Zhang](http://yulunzhang.com/)
 **"RIFLE: Removal of Image Flicker-Banding via Latent Diffusion Enhancement", arxiv 2025**
 
 [![page](https://img.shields.io/badge/Project-Page-blue?logo=github)](https://libozhu03.github.io/RIFLE/)
@@ -245,7 +245,7 @@ We also thank our collaborators and contributors for their valuable feedback and
 ```bibtex
 @inproceedings{zhu2026rifle,
   title={{RIFLE}: Removal of Image Flicker-Banding via Latent Diffusion Enhancement},
-  author={Libo, Zhu and Zihan, Zhou and Xiaoyang, Liu and Weihang, Zhang and Keyu, Shi and Yifan, Fu and Yulun, Zhang},
+  author={Zhu, Libo and Zhou, Zihan and Liu, Xiaoyang and Zhou, Zhiyi and Zhang, Weihang and Shi, Keyu and Fu, Yifan and Zhang, Yulun},
   booktitle={NeurIPS},
   year={2026}
 }
